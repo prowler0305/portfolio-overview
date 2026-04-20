@@ -1,4 +1,4 @@
-# 🚀 Backend Systems & Platform Engineering Portfolio
+# 🚀 Systems & Platform Engineering Portfolio
 
 This repository is part of a broader hands-on portfolio focused on building **production-grade backend systems, event-driven architectures, and platform engineering tooling**.
 
